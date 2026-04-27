@@ -1,0 +1,9 @@
+{
+  "name": "UI Component Builder Pro",
+  "description": "Professional tool for building, variant management, and live previewing UI components with structured JS output.",
+  "requestFramePermissions": [
+    "clipboard-read",
+    "clipboard-write"
+  ],
+  "majorCapabilities": []
+}
